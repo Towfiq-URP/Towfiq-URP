@@ -17,7 +17,6 @@
 
 I am an urban planning graduate (CGPA 3.66/4.00) who builds machine learning tools to measure how transportation infrastructure performs, and who pays when it fails. My undergraduate thesis turned ordinary CCTV footage from Dhaka's railway level crossings into vehicle trajectories, delay estimates and an economic cost of congestion. The detection component has been accepted at **IEEE ICCIT 2026**.
 
-I am now working toward a PhD in transportation engineering. The question I want to pursue is how grounded multimodal AI can measure risky behavior by pedestrians, cyclists, micromobility and wheelchair users at highway-rail crossings, and explain that evidence to the agencies that decide which crossings to upgrade.
 
 ### Research interests
 
@@ -70,4 +69,4 @@ Ten peer-reviewed conference papers in total, on traffic operations, pedestrian 
 
 ---
 
-<p align="center"><i>Member, Institute of Transportation Engineers (ITE) · Open to research collaboration and PhD opportunities for 2027</i></p>
+<p align="center"><i>Member, Institute of Transportation Engineers (ITE) · Open to research collaboration and PhD opportunities </i></p>
