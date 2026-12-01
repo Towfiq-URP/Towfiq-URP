@@ -15,7 +15,7 @@
 
 ### About
 
-I am an urban planning graduate (CGPA 3.66/4.00) who builds machine learning tools to measure how transportation infrastructure performs, and who pays when it fails. My undergraduate thesis turned ordinary CCTV footage from Dhaka's railway level crossings into vehicle trajectories, delay estimates and an economic cost of congestion. The detection component has been accepted at **IEEE ICCIT 2026**.
+I am an urban planning graduate who works for solving contemporary urban problems via advanced machine learning methods. Research Interests: Intelligent Transportation Systems (ITS), GIS & Spatial Analysis, Sustainable Urban Development
 
 
 ### Research interests
