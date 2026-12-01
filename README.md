@@ -1,7 +1,7 @@
 <h1 align="center">Towfiqur Rashid</h1>
 
 <p align="center">
-  <b>AI and Computer Vision for Transportation Safety · Rail Level Crossings · Transport Equity</b><br>
+  <b>AI and Computer Vision for Transportation Safety · GIS and Remote Sensing · Transport Equity</b><br>
   Bachelor of Urban and Regional Planning, Rajshahi University of Engineering & Technology (RUET), Bangladesh
 </p>
 
